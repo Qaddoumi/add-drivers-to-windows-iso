@@ -1,0 +1,250 @@
+**********************
+PowerShell transcript start
+Start time: 20251115202313
+Username: DESKTOP-OTOOT2U\admin
+RunAs User: DESKTOP-OTOOT2U\admin
+Configuration Name: 
+Machine: DESKTOP-OTOOT2U (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Program Files\PowerShell\7\pwsh.dll
+Process ID: 3556
+PSVersion: 7.5.4
+PSEdition: Core
+GitCommitId: 7.5.4
+OS: Microsoft Windows 10.0.26100
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is C:\Users\admin\github\add-drivers-to-windows-iso\virtio_inject_20251115_202313.log
+Welcome to the VirtIO Driver Injector for Windows ISO!
+=========================================================
+ISO drive letter set to D:
+VirtIO path set to C:\Users\admin\github\add-drivers-to-windows-iso\virtio
+
+Copying Windows ISO contents...
+Copy complete!
+
+Getting image information:
+
+ImageIndex       : 1
+ImageName        : Windows 11 Home
+ImageDescription : Windows 11 Home
+ImageSize        : 22,235,588,527 bytes
+
+ImageIndex       : 2
+ImageName        : Windows 11 Home N
+ImageDescription : Windows 11 Home N
+ImageSize        : 21,617,771,836 bytes
+
+ImageIndex       : 3
+ImageName        : Windows 11 Home Single Language
+ImageDescription : Windows 11 Home Single Language
+ImageSize        : 22,213,449,980 bytes
+
+ImageIndex       : 4
+ImageName        : Windows 11 Education
+ImageDescription : Windows 11 Education
+ImageSize        : 23,183,114,242 bytes
+
+ImageIndex       : 5
+ImageName        : Windows 11 Education N
+ImageDescription : Windows 11 Education N
+ImageSize        : 22,545,047,299 bytes
+
+ImageIndex       : 6
+ImageName        : Windows 11 Pro
+ImageDescription : Windows 11 Pro
+ImageSize        : 23,205,470,491 bytes
+
+ImageIndex       : 7
+ImageName        : Windows 11 Pro N
+ImageDescription : Windows 11 Pro N
+ImageSize        : 22,566,006,362 bytes
+
+ImageIndex       : 8
+ImageName        : Windows 11 Pro Education
+ImageDescription : Windows 11 Pro Education
+ImageSize        : 23,183,164,880 bytes
+
+ImageIndex       : 9
+ImageName        : Windows 11 Pro Education N
+ImageDescription : Windows 11 Pro Education N
+ImageSize        : 22,545,073,068 bytes
+
+ImageIndex       : 10
+ImageName        : Windows 11 Pro for Workstations
+ImageDescription : Windows 11 Pro for Workstations
+ImageSize        : 23,183,215,518 bytes
+
+ImageIndex       : 11
+ImageName        : Windows 11 Pro N for Workstations
+ImageDescription : Windows 11 Pro N for Workstations
+ImageSize        : 22,545,098,837 bytes
+
+Detected Architecture: amd64
+
+Scanning for available VirtIO drivers...
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\amd64\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\NetKVM\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\viostor\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\vioscsi\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\Balloon\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\qemupciserial\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\qxl\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\qxldod\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\viofs\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\viogpudo\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\vioinput\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\viorng\w11\amd64
+Checking for drivers in: C:\Users\admin\github\add-drivers-to-windows-iso\virtio\vioserial\w11\amd64
+
+Available VirtIO driver categories:
+1. amd64
+2. NetKVM
+
+Enter the numbers of drivers to inject (comma-separated, or 'all' for all drivers):
+
+Selected drivers for injection:
+  - amd64
+  - NetKVM
+
+Mounting install.wim (Index: 6)...
+
+Path   : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir
+Online : False
+
+Injecting drivers into install.wim...
+  Injecting amd64...
+
+Driver           : oem0.inf
+OriginalFileName : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir\Windows\System32\DriverStore\FileReposito
+                   ry\vioscsi.inf_amd64_24727626b1893093\vioscsi.inf
+InBox            : False
+CatalogFile      : vioscsi.cat
+ClassName        : SCSIAdapter
+ClassGuid        : {4D36E97B-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Storage controllers
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : Red Hat, Inc.
+Date             : 2025-07-09 12:00:00 AM
+Version          : 100.101.104.28500
+
+
+Driver           : oem1.inf
+OriginalFileName : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir\Windows\System32\DriverStore\FileReposito
+                   ry\viostor.inf_amd64_92d16130a01291fb\viostor.inf
+InBox            : False
+CatalogFile      : viostor.cat
+ClassName        : SCSIAdapter
+ClassGuid        : {4D36E97B-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Storage controllers
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : Red Hat, Inc.
+Date             : 2025-07-09 12:00:00 AM
+Version          : 100.101.104.28500
+
+  Injecting NetKVM...
+
+Driver           : oem2.inf
+OriginalFileName : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir\Windows\System32\DriverStore\FileReposito
+                   ry\netkvm.inf_amd64_9549f21367c38756\netkvm.inf
+InBox            : False
+CatalogFile      : netkvm.cat
+ClassName        : Net
+ClassGuid        : {4D36E972-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Network adapters
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Red Hat, Inc.
+Date             : 2025-07-09 12:00:00 AM
+Version          : 100.101.104.28500
+
+Unmounting install.wim...
+
+LogPath          : C:\WINDOWS\Logs\DISM\dism.log
+ScratchDirectory : 
+LogLevel         : WarningsInfo
+
+
+Mounting boot.wim (Index: 2)...
+
+Path   : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir
+Online : False
+
+Injecting drivers into boot.wim...
+  Injecting amd64...
+
+Driver           : oem0.inf
+OriginalFileName : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir\Windows\System32\DriverStore\FileReposito
+                   ry\vioscsi.inf_amd64_24727626b1893093\vioscsi.inf
+InBox            : False
+CatalogFile      : vioscsi.cat
+ClassName        : SCSIAdapter
+ClassGuid        : {4D36E97B-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Storage controllers
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : Red Hat, Inc.
+Date             : 2025-07-09 12:00:00 AM
+Version          : 100.101.104.28500
+
+
+Driver           : oem1.inf
+OriginalFileName : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir\Windows\System32\DriverStore\FileReposito
+                   ry\viostor.inf_amd64_92d16130a01291fb\viostor.inf
+InBox            : False
+CatalogFile      : viostor.cat
+ClassName        : SCSIAdapter
+ClassGuid        : {4D36E97B-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Storage controllers
+BootCritical     : True
+DriverSignature  : Signed
+ProviderName     : Red Hat, Inc.
+Date             : 2025-07-09 12:00:00 AM
+Version          : 100.101.104.28500
+
+  Injecting NetKVM...
+
+Driver           : oem2.inf
+OriginalFileName : C:\Users\admin\github\add-drivers-to-windows-iso\scratchdir\Windows\System32\DriverStore\FileReposito
+                   ry\netkvm.inf_amd64_9549f21367c38756\netkvm.inf
+InBox            : False
+CatalogFile      : netkvm.cat
+ClassName        : Net
+ClassGuid        : {4D36E972-E325-11CE-BFC1-08002BE10318}
+ClassDescription : Network adapters
+BootCritical     : False
+DriverSignature  : Signed
+ProviderName     : Red Hat, Inc.
+Date             : 2025-07-09 12:00:00 AM
+Version          : 100.101.104.28500
+
+Unmounting boot.wim...
+
+LogPath          : C:\WINDOWS\Logs\DISM\dism.log
+ScratchDirectory : 
+LogLevel         : WarningsInfo
+
+
+Creating new ISO with VirtIO drivers...
+ADK not found. Downloading oscdimg.exe...
+oscdimg.exe downloaded successfully.
+
+
+Cleaning up temporary files...
+
+=========================================================
+VirtIO driver injection completed successfully!
+Output ISO: C:\Users\admin\github\add-drivers-to-windows-iso\windows11_virtio.iso
+=========================================================
+
+Press Enter to exit...
+
+**********************
+PowerShell transcript end
+End time: 20251115202957
+**********************
